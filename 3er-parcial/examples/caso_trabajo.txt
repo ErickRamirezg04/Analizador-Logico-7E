@@ -1,0 +1,5 @@
+Regla 1: Si es lunes entonces inicio turno.
+Regla 2: Si inicio turno y estoy programado entonces voy a trabajar.
+Regla 3: Si voy a trabajar entonces registro asistencia.
+Es lunes.
+Estoy programado.

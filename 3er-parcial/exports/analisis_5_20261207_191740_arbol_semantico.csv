@@ -1,0 +1,53 @@
+﻿Nodo,Padre,Rama,Fórmula / nodo,Regla aplicada,Estado
+1,—,1,T (((((x[1] → x[2]) ∧ ((x[2] ∧ x[12]) → x[13])) ∧ (x[13] → x[31])) ∧ x[1]) ∧ x[12]),Descomposición de T (((((x[1] → x[2]) ∧ ((x[2] ∧ x[12]) → x[13])) ∧ (x[13] → x[31])) ∧ x[1]) ∧ x[12]),Expandida
+2,1,1,T ((((x[1] → x[2]) ∧ ((x[2] ∧ x[12]) → x[13])) ∧ (x[13] → x[31])) ∧ x[1]),Descomposición de T ((((x[1] → x[2]) ∧ ((x[2] ∧ x[12]) → x[13])) ∧ (x[13] → x[31])) ∧ x[1]),Expandida
+3,2,1,T x[12],Regla α: misma rama,En desarrollo
+4,3,1,T (((x[1] → x[2]) ∧ ((x[2] ∧ x[12]) → x[13])) ∧ (x[13] → x[31])),Descomposición de T (((x[1] → x[2]) ∧ ((x[2] ∧ x[12]) → x[13])) ∧ (x[13] → x[31])),Expandida
+5,4,1,T x[1],Regla α: misma rama,En desarrollo
+6,5,1,T ((x[1] → x[2]) ∧ ((x[2] ∧ x[12]) → x[13])),Descomposición de T ((x[1] → x[2]) ∧ ((x[2] ∧ x[12]) → x[13])),Expandida
+7,6,1,T (x[13] → x[31]),Descomposición de T (x[13] → x[31]),Expandida
+8,7,1,T (x[1] → x[2]),Descomposición de T (x[1] → x[2]),Expandida
+9,8,1,T ((x[2] ∧ x[12]) → x[13]),Descomposición de T ((x[2] ∧ x[12]) → x[13]),Expandida
+10,9,1,Bifurcación de T (x[13] → x[31]),Regla β: apertura de ramas,Bifurcación
+11,10,1.a,Rama 1.a,Alternativa de la regla β,Bifurcación
+12,11,1.a,F x[13],Regla β: alternativa,En desarrollo
+13,12,1.a,Bifurcación de T (x[1] → x[2]),Regla β: apertura de ramas,Bifurcación
+14,13,1.a.a,Rama 1.a.a,Alternativa de la regla β,Bifurcación
+15,14,1.a.a,F x[1],Regla β: alternativa,En desarrollo
+16,15,1.a.a,* Cierre: x[1] y ¬x[1],Literal complementario,Rama cerrada
+17,13,1.a.b,Rama 1.a.b,Alternativa de la regla β,Bifurcación
+18,17,1.a.b,T x[2],Regla β: alternativa,En desarrollo
+19,18,1.a.b,Bifurcación de T ((x[2] ∧ x[12]) → x[13]),Regla β: apertura de ramas,Bifurcación
+20,19,1.a.b.a,Rama 1.a.b.a,Alternativa de la regla β,Bifurcación
+21,20,1.a.b.a,F (x[2] ∧ x[12]),Descomposición de F (x[2] ∧ x[12]),Expandida
+22,21,1.a.b.a,Bifurcación de F (x[2] ∧ x[12]),Regla β: apertura de ramas,Bifurcación
+23,22,1.a.b.a.a,Rama 1.a.b.a.a,Alternativa de la regla β,Bifurcación
+24,23,1.a.b.a.a,F x[2],Regla β: alternativa,En desarrollo
+25,24,1.a.b.a.a,* Cierre: x[2] y ¬x[2],Literal complementario,Rama cerrada
+26,22,1.a.b.a.b,Rama 1.a.b.a.b,Alternativa de la regla β,Bifurcación
+27,26,1.a.b.a.b,F x[12],Regla β: alternativa,En desarrollo
+28,27,1.a.b.a.b,* Cierre: x[12] y ¬x[12],Literal complementario,Rama cerrada
+29,19,1.a.b.b,Rama 1.a.b.b,Alternativa de la regla β,Bifurcación
+30,29,1.a.b.b,T x[13],Regla β: alternativa,En desarrollo
+31,30,1.a.b.b,* Cierre: x[13] y ¬x[13],Literal complementario,Rama cerrada
+32,10,1.b,Rama 1.b,Alternativa de la regla β,Bifurcación
+33,32,1.b,T x[31],Regla β: alternativa,En desarrollo
+34,33,1.b,Bifurcación de T (x[1] → x[2]),Regla β: apertura de ramas,Bifurcación
+35,34,1.b.a,Rama 1.b.a,Alternativa de la regla β,Bifurcación
+36,35,1.b.a,F x[1],Regla β: alternativa,En desarrollo
+37,36,1.b.a,* Cierre: x[1] y ¬x[1],Literal complementario,Rama cerrada
+38,34,1.b.b,Rama 1.b.b,Alternativa de la regla β,Bifurcación
+39,38,1.b.b,T x[2],Regla β: alternativa,En desarrollo
+40,39,1.b.b,Bifurcación de T ((x[2] ∧ x[12]) → x[13]),Regla β: apertura de ramas,Bifurcación
+41,40,1.b.b.a,Rama 1.b.b.a,Alternativa de la regla β,Bifurcación
+42,41,1.b.b.a,F (x[2] ∧ x[12]),Descomposición de F (x[2] ∧ x[12]),Expandida
+43,42,1.b.b.a,Bifurcación de F (x[2] ∧ x[12]),Regla β: apertura de ramas,Bifurcación
+44,43,1.b.b.a.a,Rama 1.b.b.a.a,Alternativa de la regla β,Bifurcación
+45,44,1.b.b.a.a,F x[2],Regla β: alternativa,En desarrollo
+46,45,1.b.b.a.a,* Cierre: x[2] y ¬x[2],Literal complementario,Rama cerrada
+47,43,1.b.b.a.b,Rama 1.b.b.a.b,Alternativa de la regla β,Bifurcación
+48,47,1.b.b.a.b,F x[12],Regla β: alternativa,En desarrollo
+49,48,1.b.b.a.b,* Cierre: x[12] y ¬x[12],Literal complementario,Rama cerrada
+50,40,1.b.b.b,Rama 1.b.b.b,Alternativa de la regla β,Bifurcación
+51,50,1.b.b.b,T x[13],Regla β: alternativa,En desarrollo
+52,51,1.b.b.b,"Rama abierta: {x[1]=V, x[2]=V, x[12]=V, x[13]=V, x[31]=V}",Sin fórmulas por expandir,Rama abierta

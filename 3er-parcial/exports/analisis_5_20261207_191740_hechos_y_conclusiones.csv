@@ -1,0 +1,6 @@
+﻿Proposición,Tipo,Origen,Justificación
+es lunes,Hecho inicial,Premisa #4: Es lunes.,Premisa proporcionada por el usuario
+estoy programado,Hecho inicial,Premisa #5: Estoy programado.,Premisa proporcionada por el usuario
+inicio turno,Conclusión derivada,R1,El antecedente se satisfizo con: es lunes
+voy a trabajar,Conclusión derivada,R2,"El antecedente se satisfizo con: inicio turno, estoy programado"
+registro asistencia,Conclusión derivada,R3,El antecedente se satisfizo con: voy a trabajar

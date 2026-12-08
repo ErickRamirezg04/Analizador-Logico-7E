@@ -1,0 +1,2 @@
+﻿Orden,Regla,Regla ingresada,Antecedente demostrado,Evidencia,Consecuentes,Nuevos hechos
+1,R1,Premisa #1: Si es lunes entonces inicio turno.,es lunes,es lunes,inicio turno,inicio turno

@@ -1,0 +1,32 @@
+﻿Posición,Token,Tipo
+1,si,Palabra / posible inicio condicional
+2,es,Palabra de proposición
+3,lunes,Palabra de proposición
+4,entonces,Conector condicional
+5,inicio,Palabra de proposición
+6,turno,Palabra de proposición
+7,.,Puntuación
+8,si,Palabra / posible inicio condicional
+9,inicio,Palabra de proposición
+10,turno,Palabra de proposición
+11,y,Conector AND
+12,estoy,Palabra de proposición
+13,programado,Palabra de proposición
+14,entonces,Conector condicional
+15,voy,Palabra de proposición
+16,a,Palabra de proposición
+17,trabajar,Palabra de proposición
+18,.,Puntuación
+19,si,Palabra / posible inicio condicional
+20,voy,Palabra de proposición
+21,a,Palabra de proposición
+22,trabajar,Palabra de proposición
+23,entonces,Conector condicional
+24,registro,Palabra de proposición
+25,asistencia,Palabra de proposición
+26,.,Puntuación
+27,es,Palabra de proposición
+28,lunes,Palabra de proposición
+29,.,Puntuación
+30,estoy,Palabra de proposición
+31,programado,Palabra de proposición

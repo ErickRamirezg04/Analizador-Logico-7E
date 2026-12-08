@@ -1,0 +1,2 @@
+﻿Regla,Operando izquierdo,Conector,Operando derecho,Tipo,Subfórmula resultante
+R1,x[1],→,x[2],Condicional (SI…ENTONCES / →),(x[1] → x[2])

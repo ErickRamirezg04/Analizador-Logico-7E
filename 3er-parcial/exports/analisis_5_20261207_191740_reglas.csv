@@ -1,0 +1,9 @@
+﻿Regla,Operando izquierdo,Conector,Operando derecho,Tipo,Subfórmula resultante
+R1,x[1],→,x[2],Condicional (SI…ENTONCES / →),(x[1] → x[2])
+R2,x[2],∧,x[12],Conjunción (AND / Y),(x[2] ∧ x[12])
+R3,(x[2] ∧ x[12]),→,x[13],Condicional (SI…ENTONCES / →),((x[2] ∧ x[12]) → x[13])
+R4,(x[1] → x[2]),∧,((x[2] ∧ x[12]) → x[13]),Conjunción (AND / Y),((x[1] → x[2]) ∧ ((x[2] ∧ x[12]) → x[13]))
+R5,x[13],→,x[31],Condicional (SI…ENTONCES / →),(x[13] → x[31])
+R6,((x[1] → x[2]) ∧ ((x[2] ∧ x[12]) → x[13])),∧,(x[13] → x[31]),Conjunción (AND / Y),(((x[1] → x[2]) ∧ ((x[2] ∧ x[12]) → x[13])) ∧ (x[13] → x[31]))
+R7,(((x[1] → x[2]) ∧ ((x[2] ∧ x[12]) → x[13])) ∧ (x[13] → x[31])),∧,x[1],Conjunción (AND / Y),((((x[1] → x[2]) ∧ ((x[2] ∧ x[12]) → x[13])) ∧ (x[13] → x[31])) ∧ x[1])
+R8,((((x[1] → x[2]) ∧ ((x[2] ∧ x[12]) → x[13])) ∧ (x[13] → x[31])) ∧ x[1]),∧,x[12],Conjunción (AND / Y),(((((x[1] → x[2]) ∧ ((x[2] ∧ x[12]) → x[13])) ∧ (x[13] → x[31])) ∧ x[1]) ∧ x[12])
